@@ -30,4 +30,4 @@ print(car1.name,car1.speed,car1.color)
 print(car2.name,car2.speed,car2.color)
 print(car3.name,car3.speed,car3.color)
 
-print(f"자동차의 이름은 {car1.name} 이고 초기속도는 {car1.speed}, 색상은 {car1.color}")
+print(f"자동차의 이름은 {car1.name} 이고 초기 속도는 {car1.speed}, 색상은 {car1.color}")
